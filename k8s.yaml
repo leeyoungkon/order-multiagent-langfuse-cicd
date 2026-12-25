@@ -39,8 +39,8 @@ spec:
         app: order-multiagent
     spec:
       containers:
-      - name: app
-        image: yklee2002/order-multiagent
+      - name: app 
+        image: yklee2002/order-multiagent:55bf2e50e852f69fab1bfbcb545b6a407cc4d9f6
         imagePullPolicy: Always
 
         ports:
